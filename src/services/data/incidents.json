@@ -1,0 +1,19 @@
+{
+  "incidents": [
+    {
+      "id": 1,
+      "tipo": "Avería Infraestructura",
+      "linea": "R2",
+      "trayecto": "Maçanet-Massanes - Arenys de Mar",
+      "repercusion": "Demoras graves en la línea",
+      "severity": "high",
+      "status": "active",
+      "created_at": "2024-01-15 08:30:00",
+      "assigned_team": "Control Circulación",
+      "descripcion_breve": "Avería en sistema de señalización entre Blanes y Malgrat de Mar",
+      "prevision_solucion": "Fin del servicio en horas",
+      "acciones": ["Comunicación con los usuarios", "PAT Bus"],
+      "acciones_resolucion": ["Técnicos de Adif trabajando"]
+    }
+  ]
+}
